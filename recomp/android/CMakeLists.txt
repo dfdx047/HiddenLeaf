@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # libun5.so: Naruto Shippuden: Ultimate Ninja 5 recompiled, for Android arm64. Configured by recomp/android/build.sh with
 # the NDK's toolchain file. The runtime has no window here: it sends its GS stream through a ring in memory to
 # libbt4gsx.so (PCSX2's GS with Vulkan, ARMSX2's Android build, the integration of Dragon Rage's port/bt4).

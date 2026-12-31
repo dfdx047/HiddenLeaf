@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # un5pc: Ultimate Ninja 5 recompiled for the PC with the Android's drawing (recomp/pc/hl_pc_main.cpp): the runtime headless as
 # in recomp/android/CMakeLists.txt (its GS stream into a ring), the same host code of the game (hl_game.cpp, Nominum's VU1),
 # and libbt4gsx.so for Linux (recomp/pc/build_gsx_pc.sh) loaded at run time. Configured by recomp/pc/build.sh. clang, as

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // tools/yuvtest: the film converter of patch 0062 (hl_yuv2rgba.h) against swscale's C path, frame by frame.
 // Input: raw yuv420p 512x448 frames, e.g. ffmpeg -i build/disc/PSS/OPENING.PSS -frames:v 200 -f rawvideo -pix_fmt yuv420p o.yuv
 // PC:      g++ -O2 -I build/PS2Recomp/ps2xRuntime/src/lib/Kernel/Stubs tools/yuvtest/test.cpp $(pkg-config --cflags --libs libswscale libavutil)

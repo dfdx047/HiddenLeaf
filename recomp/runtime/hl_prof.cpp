@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Hidden Leaf: a sampling profiler inside the runtime (HL_PROF=1), for the PC (where gdb cannot attach: ptrace_scope 1, no
 // perf) and for the devices. A CPU-time timer (ITIMER_PROF, HL_PROF_US microseconds, default 1000) interrupts whichever
 // thread is running; the handler keeps the interrupted instruction address and the thread id. hlProfDump() (at exit, and

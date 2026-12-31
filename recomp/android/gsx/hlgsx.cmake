@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # libbt4gsx.so of Hidden Leaf: the same library as Dragon Rage's port/bt4/gsx (ARMSX2's GS reading the live stream, hl_gsx.cpp),
 # with the native fight renderer next to it (hl_native.cpp). Included at the end of ARMSX2's Android build, from
 # Dragon Rage's tree, untouched (with -DARMSX2_EXTRA_CMAKE=<this file>; see build_gsx.sh).

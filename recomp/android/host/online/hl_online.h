@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Hidden Leaf: the online match in the engine (hl_online.cpp). The app's Online screen writes <root>/online/session.txt and starts
 // the game; this reads it, makes the line to the other phone and keeps the two games in step, once per vsync.
 #pragma once

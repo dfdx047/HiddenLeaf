@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 """vifdump.py: reads the HL_VIF_DUMP pairs (<base>.vif and <base>.gif, or .vif.zst and .gif.zst; docs/vifdump.md).
 
   vifdump.py info BASE...    header, start snapshot, record counts per type and per GIF path, sizes, vsyncs, the sequence

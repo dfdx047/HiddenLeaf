@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Hidden Leaf (Android): NOMINUM_VU1=1, the VIF1 and VU1 of Nominum Render (core/vif1, its VU1 with the recompiled blocks of
 // nominum-vurec) instead of the runtime's processVIF1Data, through runtime/hl_nominum_vu1.h.
 //

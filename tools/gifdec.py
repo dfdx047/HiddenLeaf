@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 """
 Hidden Leaf: decodes the hl_gif.bin the runtime writes with HL_GIF_LOG=N@S (u32 path, u32 size, the packet) into
 GIFtags and GS register writes, one line per loop.

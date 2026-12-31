@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Tests of online/lockstep.cpp (from Dragon Rage's bt2/plugin/tests): two sides in a simulated network (late, lost, repeated, reordered
 // and damaged packets), each with its own player, must give the game on both the same two controllers at every field, the ones the
 // players made `delay` fields before. On a computer: recomp/android/host/online/tests/run.sh

@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # hl_route_mix.py BASE [--char MOVES] [--char-at V] [--mix]: a device route (the v3r base, one "V:WORDS" per comma) with
 #  --char "DOWN RIGHT": cursor moves on the character select before the 1P choice (the step at --char-at, 4373 in v3r).
 #    From the cursor on Naruto (this memcard): "RIGHT RIGHT" Neji, "DOWN" Sakura, "DOWN RIGHT" Kakashi; RIGHT and LEFT

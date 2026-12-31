@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # device-profile.sh: limits a handheld (Retroid Pocket 5 / Snapdragon 865, AYN Odin 2 Mini / Snapdragon 8 Gen 2)
 # to behave like a weaker Snapdragon,
 # to measure and optimize the ports (PS2 recomp, Xbox 360) against it. Method: claude/perfis-de-desempenho.md.

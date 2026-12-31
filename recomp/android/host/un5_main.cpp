@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // SDL_main of the Hidden Leaf engine (libun5.so). GameActivity passes the game folder, the app's native libraries, the GPU
 // driver (folder and file, "" for the system's) and the base ISO as /proc/self/fd/N.
 //

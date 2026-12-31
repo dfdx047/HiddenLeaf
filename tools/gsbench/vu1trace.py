@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # vu1trace.py <a_vu1.cap> <a_first> <b_vu1.cap> <b_first> [n]: the VU1 instruction traces (HLB_VU1TRACE) of the
 # starts a_first.. and b_first.. side by side: for each start, the first instruction whose pc, VI or VF differ
 import struct, sys

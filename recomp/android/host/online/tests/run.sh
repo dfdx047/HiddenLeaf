@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # The online match's tests on the PC (no game, no phone): the lockstep and the settings' conversation over simulated lossy lines, and
 # two whole matches over the loopback and over a stand-in for the room's relay. C++17, with the address and undefined-behaviour
 # sanitizers. Run: recomp/android/host/online/tests/run.sh   (the programs go to $OUT, default a temporary folder)

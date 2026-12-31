@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # recomp/pc/build_gsx_pc.sh: ARMSX2's GS runner for the PC (Linux x86_64, Vulkan), the same GS the Android build uses
 # (libbt4gsx: ARMSX2 replaying the live GS stream), so the PC can draw what the devices draw and compare it with PCSX2.
 #   build/armsx2-pc   a local clone of Dragon Rage's ARMSX2 (same commit, Dragon Rage's local changes, then

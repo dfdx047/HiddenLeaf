@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 import numpy as np, sys
 st=open(sys.argv[1],'rb').read()   # pg2.cap.state
 off=int(sys.argv[3]) if len(sys.argv)>3 else 425

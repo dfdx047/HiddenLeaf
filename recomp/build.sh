@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # Hidden Leaf: from the player's European ISO to the recompiled game, on a Linux PC.
 #
 #   recomp/build.sh <Naruto Shippuden - Ultimate Ninja 5 (Europe).iso> [--run]
