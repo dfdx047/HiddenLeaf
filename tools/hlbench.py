@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 """Compares the bench records of PCSX2 (HLBench.cpp, out of the repository) and of the recomp (recomp/runtime/hl_bench.cpp).
 
     tools/hlbench.py info <run.bin>

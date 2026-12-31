@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Hidden Leaf's libbt4gsx.so: Dragon Rage's port/bt4/gsx/bt4_gsx.cpp, with the stream going through hl_native.cpp first.
 // (What follows is its description, with Budokai Tenkaichi 4 being Ultimate Ninja 5 here.)
 //

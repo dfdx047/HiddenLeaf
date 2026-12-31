@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // The few raylib functions the runtime still calls, without raylib: the window, the sound and the input belong to the host
 // (un5_main.cpp) here. Only the pad does anything: it reads the state the host keeps (touch controller and gamepads).
 #include "raylib.h"

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Hidden Leaf (Android, lab builds only: HL_WATCH_BUILD=1 recomp/android/build.sh): HL_WATCH=<hex address> in hl_env.txt
 // watches the 8 bytes there (patch 0061):
 //   - [watch] the guest writes that go through ps2TraceGuestWrite (the runtime's memcpy/memset and slow stores), with the

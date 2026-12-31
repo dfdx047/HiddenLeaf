@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # vu1cmp.py <a_vu1.cap> <b_vu1.cap>: the VU1 starts of each side (HLB_VU1CAP), in order: start pc, and which of the
 # 16 KB data, VF and VI differ
 import struct, sys, hashlib

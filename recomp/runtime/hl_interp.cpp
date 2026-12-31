@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Hidden Leaf: an interpreter for the EE (R5900) code the engine was not recompiled from (docs/plano.md, "Mods sem pacote
 // de código"). It is a RecompiledFunction like the generated ones and keeps their contract: it runs from ctx->pc, a call
 // goes through dispatchGuestBranch, a jump or a return leaves with ctx->pc on the target, a backward branch is an EE safe

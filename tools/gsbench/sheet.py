@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # sheet.py <pcsx2 prefix> <recomp txt> <hl_frames dir> <out.png> [fight|overlay]: PCSX2 (left) x recomp (right) per shot
 # (HLB_SHOT by fight frame, or HLB_OSHOT by vsyncs after an overlay appears)
 import sys, os, re, glob

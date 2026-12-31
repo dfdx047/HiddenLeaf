@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # recomp/android/build_gsx.sh: libbt4gsx.so of Hidden Leaf (recomp/android/gsx), into android/app/src/main/jniLibs. ARMSX2's
 # core comes from Dragon Rage's tree (port/build/bt4/ARMSX2: 90126bdfea + its patch, built once by build_bt4.py --armsx2),
 # copied into build/armsx2-hl and changed there by recomp/android/gsx/patches/*.patch (Dragon Rage's tree is only read).

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Hidden Leaf: Ultimate Ninja 5's overlays in the recompiled runtime.
 //
 // The game loads its code for a mode from PRG/ (BTL.BIN fights, ADV.BIN the adventure, ETC.BIN the rest, TEXT*.BIN

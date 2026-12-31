@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Hidden Leaf on the PC with the Android's drawing: the headless runtime (PS2X_HEADLESS_HOST, its GS stream into a ring,
 // hl_gs_live.cpp) and libbt4gsx.so built for Linux (recomp/pc/hlgsx_pc.cmake: ARMSX2's GS on Vulkan plus the native fight
 // renderer, hl_native.cpp), as recomp/android/host/un5_main.cpp does on the devices, without its window, touch and JNI.

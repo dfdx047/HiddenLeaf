@@ -189,6 +189,14 @@ Ferramentas: `tools/un5.py` (`verify`, `extract`, `overlays`, `diff`, `unpack`, 
 `tools/ramdiff.py`, `tools/vifdump.py`. Notas técnicas: [docs/plano.md](docs/plano.md),
 [docs/analise-elf.md](docs/analise-elf.md), [docs/online.md](docs/online.md).
 
+## Como dar crédito
+
+Se você fizer fork, redistribuir ou reutilizar código escrito por **DFD (dfdx047)** no HiddenLeaf, mantenha [LICENSE](LICENSE), [NOTICE](NOTICE), os cabeçalhos de copyright/SPDX nos arquivos de autoria de **DFD (dfdx047)** e a atribuição na tela **Sobre** do app (termo adicional da **Seção 7(b)** da GPLv3 apenas para a parte de DFD (dfdx047) — veja [NOTICE](NOTICE)), creditando **DFD (dfdx047)** ([https://github.com/dfdx047/HiddenLeaf](https://github.com/dfdx047/HiddenLeaf)) junto aos projetos de terceiros.
+
+## Licença
+
+Distribuído sob a **GNU General Public License v3.0 ou posterior (GPL-3.0-or-later)** ([LICENSE](LICENSE)), com termo adicional da Seção 7(b) em [NOTICE](NOTICE) apenas para a parte de DFD (dfdx047).
+
 ## Créditos
 
 - [PS2Recomp](https://github.com/ran-j/PS2Recomp), de ran-j: o recompilador estático e o runtime dele.

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // MatchSession (match_session.cpp) as the vsync hook uses it, from Dragon Rage's bt2/plugin/tests/fight_tests.cpp: two games in two
 // threads on real UDP sockets (the loopback), or only through a relay channel standing in for the room's WebSocket. Each asks for its
 // pads once per field like the vsync hook. What both are given must be the two pads the players made, the host's as player 1; the one

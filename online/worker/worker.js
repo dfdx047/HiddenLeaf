@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Hidden Leaf Online: the rooms of Hidden Leaf (Naruto Shippuden: Ultimate Ninja 5, SLES-55605, game id "un5") over the
 // internet. A Cloudflare Worker with a D1 database (schema.sql), made from Dragon Rage's Tag Team Online Worker
 // (port/tagnet-worker there). It never carries the game itself: it gives a room a six-digit code, tells the two players

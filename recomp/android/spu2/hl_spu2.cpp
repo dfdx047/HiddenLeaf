@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // The SPU2 of ARMSX2 (PCSX2's, with its NEON reverb) under ps2xIOP. Its sources compile unchanged against compat/; this file
 // is the part of pcsx2/SPU2/spu2.cpp that is not about PCSX2's output stream and settings, and the ties to the IOP: its
 // registers, DMA channels 4 and 7, its interrupts, its clock. Everything runs on the thread of the IOP.

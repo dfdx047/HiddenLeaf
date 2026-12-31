@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 """
 Hidden Leaf: the game's own heap in two RAM dumps (32 MB, e.g. HLB_RAM=1 of the PCSX2 bench and of the PC recomp), block
 by block. The pool starts at the ELF's end + 0x10 (0x928910 for the European ELF); each block's header is +0 the block

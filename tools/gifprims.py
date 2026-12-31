@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 """
 Hidden Leaf: the primitives of an hl_gif.bin (HL_GIF_LOG=N@S on the PC, or a .gif of HL_VIF_DUMP), for the 2D widescreen
 of the menus: one line per primitive with its type, context, frame buffer (FBP, FBW), scissor, texture (TBP0) and the

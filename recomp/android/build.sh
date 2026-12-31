@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # recomp/android/build.sh: libun5.so for Android arm64, from what recomp/build.sh left in build/ (PS2Recomp with its patches
 # and the generated code), and everything the launcher needs next to it, into android/app/src/main (git ignores both:
 # jniLibs/ carries the game's code). Then: cd android && ./gradlew assembleDebug

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Comparison bench against PCSX2 (PC only; docs/plano.md "Bancada contra o PCSX2"). The same records as the PCSX2 bench
 // hook (build/pcsx2-bench/src/pcsx2/HLBench.cpp, kept out of this repository), read by tools/hlbench.py.
 //

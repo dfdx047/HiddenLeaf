@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # hl_fight_stats.py RUN...: build/lab/mia3/<RUN>/ perf lines in windows relative to fight 1 (A = f+0..440, B = f+460..2400)
 import sys,re
 # fight-relative windows: A = f+0..f+440 (the fight before the CPU's health drops), B = f+460..f+2400

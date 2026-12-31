@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 """gsdump.py: looks into a PCSX2 GS dump (.gs, .gs.zst) as HL_GS_DUMP writes it on Android.
 
   gsdump.py info FILE...          header (state version, serial, crc, screenshot) and the packets: transfers per path,

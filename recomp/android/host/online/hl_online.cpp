@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Hidden Leaf: the online match in the engine. The app's Online screen (android/.../ui/screens/OnlineScreen.kt) finds the other player
 // through the rooms service (online/worker), writes <root>/online/session.txt and starts the game; this file:
 //   - reads the session file once (and renames it, so the next start is an ordinary one);

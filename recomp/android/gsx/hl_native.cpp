@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // The native fight renderer of Hidden Leaf. HL_NATIVE=1 turns it on.
 //
 // In a fight the game's VU1 sends about 60 thousand vertices a frame, and the GS thread of PCSX2 spends more on parsing them,

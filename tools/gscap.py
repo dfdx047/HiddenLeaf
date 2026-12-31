@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 """gscap.py FILE: what a captured fight frame draws (HL_GSCAP): by path, frame buffer, texture, primitive and vertices.
 
 Follows GIF tags. PACKED regs: A+D (0xE) updates registers, STQ/RGBA/UV/XYZ2/XYZF2/FOG. REGLIST (mode 1) counts vertices

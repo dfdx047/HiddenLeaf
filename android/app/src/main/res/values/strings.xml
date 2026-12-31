@@ -240,7 +240,7 @@
     <string name="progress_downloading">Downloading… %1$s</string>
     <string name="err_https_only">Only https links are accepted.</string>
     <string name="err_download_not_zip">That link did not give a .zip file (it may be a web page).</string>
-    <string name="about_author">by dfdx047</string>
+    <string name="about_author">by DFD (dfdx047)</string>
     <string name="github_repo">GitHub repository</string>
     <string name="check_updates">Check for updates</string>
     <string name="update_available">Update available</string>

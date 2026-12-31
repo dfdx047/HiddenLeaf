@@ -1,0 +1,36 @@
+HiddenLeaf
+Copyright (c) 2026 DFD (dfdx047)
+Repository: https://github.com/dfdx047/HiddenLeaf
+
+Licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later;
+see LICENSE).
+
+================================================================================
+Additional Terms under GPLv3 Section 7(b) (DFD (dfdx047) contributions only)
+================================================================================
+
+Pursuant to Section 7(b) of the GNU General Public License version 3, the
+following additional requirement applies ONLY to the code and contributions
+authored by DFD (dfdx047) in this repository:
+
+  Redistributions and modified versions must preserve reasonable legal notices
+  and author attributions for DFD (dfdx047) — including copyright/SPDX headers
+  in the source files authored by DFD (dfdx047) and the author/project
+  attribution displayed in the application's "About" ("Sobre") screen.
+
+This Section 7(b) requirement applies strictly to DFD (dfdx047)'s own original
+contributions and does NOT add restrictions to, nor alter the licenses of, any
+third-party components.
+
+================================================================================
+Third-Party Components and Credits
+================================================================================
+
+- PS2Recomp (ran-j) — GPL-3.0 (https://github.com/ran-j/PS2Recomp)
+- Regulus CiberSec & Tenkaichi3DecompAndroid (Dragon Rage) — AGPL-3.0 (`RelaySocket.kt` origin, https://github.com/dfdx047/Tenkaichi3DecompAndroid)
+- ZeroFG — Apache-2.0 OR GPL-2.0-or-later
+- Twemoji font — CC-BY-4.0 / MIT (`android/app/src/main/assets/gsx/resources/fonts/Twemoji.Mozilla-license`)
+- PromptFont — CC0 / see `promptfont-license`
+- AndroidX / Jetpack Compose / Material 3 — Apache-2.0
+
+No copyrighted game files from Naruto: Ultimate Ninja 5 are included.

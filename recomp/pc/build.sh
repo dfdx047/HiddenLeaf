@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # recomp/pc/build.sh: un5pc, the PC runner with the Android's drawing (recomp/pc/CMakeLists.txt), into build/pc.
 # Needs build/PS2Recomp with the generated code (recomp/build.sh) and libbt4gsx.so for Linux (recomp/pc/build_gsx_pc.sh).
 # Run it in build/disc:  HL_GSX_ARGS="-surfaceless -dumpdir <dir>" ../pc/un5pc SLES_556.05

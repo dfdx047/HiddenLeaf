@@ -239,7 +239,7 @@
     <string name="progress_downloading">Descargando… %1$s</string>
     <string name="err_https_only">Solo se aceptan enlaces https.</string>
     <string name="err_download_not_zip">Ese enlace no devolvió un archivo .zip (puede ser una página web).</string>
-    <string name="about_author">por dfdx047</string>
+    <string name="about_author">por DFD (dfdx047)</string>
     <string name="github_repo">Repositorio en GitHub</string>
     <string name="check_updates">Buscar actualizaciones</string>
     <string name="update_available">Actualización disponible</string>

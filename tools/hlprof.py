@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 """hlprof.py: the samples of HL_PROF=1 (recomp/runtime/hl_prof.cpp, hl_prof.txt) as functions.
 
   hlprof.py hl_prof.txt [--top N] [--tid TID] [--addr2line PATH] [--lib DIR] [--callers TEXT]

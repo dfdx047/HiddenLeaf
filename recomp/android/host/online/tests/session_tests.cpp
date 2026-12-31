@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 DFD (dfdx047)
+// Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 // Tests of online/session.cpp (from Dragon Rage's bt2/plugin/tests): the settings reach the other side, the two meet only when both have
 // arrived, whatever the line loses, repeats or delays; damaged messages are refused. recomp/android/host/online/tests/run.sh
 #include "session.h"
