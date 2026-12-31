@@ -27,6 +27,7 @@ Third-Party Components and Credits
 ================================================================================
 
 - PS2Recomp (ran-j) — GPL-3.0 (https://github.com/ran-j/PS2Recomp)
+- Regulus CiberSec & Tenkaichi3DecompAndroid (Dragon Rage) — AGPL-3.0 (`RelaySocket.kt` origin, https://github.com/dfdx047/Tenkaichi3DecompAndroid)
 - ZeroFG — Apache-2.0 OR GPL-2.0-or-later
 - Twemoji font — CC-BY-4.0 / MIT (`android/app/src/main/assets/gsx/resources/fonts/Twemoji.Mozilla-license`)
 - PromptFont — CC0 / see `promptfont-license`
